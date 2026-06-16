@@ -1,0 +1,5 @@
+# macOS 系統自動產生的垃圾檔
+.DS_Store
+
+# Obsidian 的個人設定資料夾（不納入知識庫版本記錄）
+.obsidian/
